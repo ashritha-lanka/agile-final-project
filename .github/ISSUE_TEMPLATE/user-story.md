@@ -21,3 +21,9 @@ Given [initial context or precondition]
 When [action or event occurs]
 Then [expected outcome or system response]
 ```
+
+## Definition of Done
+- [ ] Code/design reviewed and meets acceptance criteria
+- [ ] All tests/QA checks passed
+- [ ] Product Owner approved
+
